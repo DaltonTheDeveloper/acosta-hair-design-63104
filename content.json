@@ -1,0 +1,32 @@
+{
+  "name": "Acosta Hair Design",
+  "tagline": "Your Saint Louis home for stunning hair transformations",
+  "about": "At Acosta Hair Design, we believe your hair is your ultimate accessory. Nestled right here in the heart of Saint Louis, our salon is a welcoming space where creativity meets comfort. We're dedicated to helping you discover a look that truly reflects your unique personality and lifestyle. From classic cuts to vibrant color, our experienced stylists are passionate about their craft and committed to making every visit a refreshing experience. Step into Acosta Hair Design and let us bring your hair dreams to life with a friendly, local touch.",
+  "services": [
+    {
+      "name": "Precision Haircuts",
+      "description": "Whether you're after a sharp new bob, a fresh trim, or a complete style overhaul, our expert stylists provide personalized cuts tailored to your unique features and lifestyle. We ensure you leave feeling confident."
+    },
+    {
+      "name": "Custom Color Services",
+      "description": "Transform your look with our bespoke coloring options, including highlights, balayage, and full-color applications. We use high-quality products to achieve vibrant, long-lasting results that enhance your natural beauty perfectly."
+    },
+    {
+      "name": "Special Event Styling",
+      "description": "Get ready for any occasion, from proms to weddings, with our professional styling. We create elegant updos, bouncy curls, or sleek finishes designed to make you shine and feel your absolute best all day long."
+    }
+  ],
+  "phone": "+13175072218",
+  "address": "1901 Park Avenue, Saint Louis, MO, 63104",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63104",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#5d847c",
+    "accent": "#a7d09c"
+  },
+  "recommended_domain": "acostahairdesign.us",
+  "template": "bold"
+}
